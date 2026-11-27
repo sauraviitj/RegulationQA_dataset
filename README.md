@@ -9,7 +9,7 @@ RegulationQA comprises **1,002 questions** over **20 documents**, including cros
 > **Reproducing the paper?** Start with the numbered, annotated series in [`code_series/`](code_series/README.md). It covers indexing, retrieval, span extraction, ablations, BERTScore, ObliQA, LLM judges, NLI and corpus analysis, and says which step produces which paper table.
 
 ---
-[![Regulation_QA Explorer](documents/demo.png)](https://ramanuxlabs.github.io/regulationqa-explorer/index.html)
+[![Regulation_QA Explorer](documents/demo.gif)](https://ramanuxlabs.github.io/regulationqa-explorer/index.html)
 ## Pipeline Architecture
 
 ![RegulationQA Pipeline Architecture](architecture.png)
